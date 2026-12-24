@@ -5,6 +5,6 @@
 </picture>
 
 Abhishek Pandey — art, design, music, games.  
-Currently learning **Three.js**, **GSAP**, and **React**.
+Learning to live life more.
 
 - Reach me: emailabhishekp@gmail.com
