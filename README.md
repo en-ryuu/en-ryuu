@@ -1,9 +1,10 @@
-- 👋 Hi, I’m Abhishek Pandey (@en-ryuu)
-- 👀 I’m interested in art, design, music and games.
-- 🌱 I’m currently learning GSAP and ThreeJS along with React.
-- 📫 How to reach me: emailabhishekp@gmail.com
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/watercolor-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="./assets/watercolor-light.svg">
+  <img alt="Abhishek Pandey" src="./assets/watercolor-dark.svg" width="100%">
+</picture>
 
-<!---
-EnRyuuX7/EnRyuuX7 is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
---->
+Abhishek Pandey — art, design, music, games.  
+Currently learning **Three.js**, **GSAP**, and **React**.
+
+- Reach me: emailabhishekp@gmail.com
